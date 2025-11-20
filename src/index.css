@@ -1,0 +1,19 @@
+/* ---------- GLOBAL ROOT + RESET ---------- */
+:root {
+  --bg: #0f1624;
+  --panel: #0f1724;
+  --muted: #9aa4b2;
+  --accent: #3b82f6;
+  --card: #1b2538;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: linear-gradient(180deg, #0b1220 0%, #0f1624 100%);
+  color: #e6eef6;
+}
